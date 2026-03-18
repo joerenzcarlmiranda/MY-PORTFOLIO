@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Alumni Survey and Management System preview</title>
+  <desc id="desc">A stylized preview of an alumni portal dashboard with dark hero header and three management cards.</desc>
+  <rect width="1200" height="760" rx="32" fill="#edf1f7"/>
+  <rect x="70" y="78" width="1060" height="176" rx="16" fill="#233345"/>
+  <text x="152" y="158" font-size="58" font-family="Arial, sans-serif" font-weight="800" fill="#ffffff">Alumni Portal</text>
+  <text x="152" y="208" font-size="22" font-family="Arial, sans-serif" fill="#d3dceb">Stay connected with your alma mater and fellow alumni</text>
+  <rect x="950" y="132" width="126" height="36" rx="18" fill="#f4fbff"/>
+  <text x="986" y="156" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#59a7df">User ID: 11</text>
+  <rect x="150" y="290" width="720" height="144" rx="16" fill="#ffffff" stroke="#dce4f2"/>
+  <rect x="150" y="290" width="6" height="144" rx="3" fill="#25c7a7"/>
+  <text x="180" y="352" font-size="36" font-family="Arial, sans-serif" font-weight="800" fill="#27c7a9">Welcome back, joerenzmiranda!</text>
+  <text x="180" y="396" font-size="18" font-family="Arial, sans-serif" fill="#697589">We’re glad to have you back. Use the dashboard to update your information,</text>
+  <text x="180" y="424" font-size="18" font-family="Arial, sans-serif" fill="#697589">complete surveys, and manage your career history.</text>
+  <rect x="150" y="468" width="280" height="190" rx="16" fill="#ffffff" stroke="#dce4f2"/>
+  <rect x="460" y="468" width="280" height="190" rx="16" fill="#ffffff" stroke="#dce4f2"/>
+  <rect x="770" y="468" width="280" height="190" rx="16" fill="#ffffff" stroke="#dce4f2"/>
+  <rect x="150" y="468" width="280" height="4" fill="#53ace2"/>
+  <rect x="460" y="468" width="280" height="4" fill="#53ace2"/>
+  <rect x="770" y="468" width="280" height="4" fill="#53ace2"/>
+  <circle cx="290" cy="528" r="18" fill="#e9f6fe" stroke="#6ab3e8"/>
+  <circle cx="600" cy="528" r="18" fill="#e9f6fe" stroke="#6ab3e8"/>
+  <circle cx="910" cy="528" r="18" fill="#e9f6fe" stroke="#6ab3e8"/>
+  <text x="224" y="590" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#273346">Alumni Survey</text>
+  <text x="556" y="590" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#273346">Job History</text>
+  <text x="856" y="590" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#273346">Account</text>
+  <rect x="240" y="616" width="102" height="34" rx="8" fill="#2c7ef4"/>
+  <rect x="545" y="616" width="130" height="34" rx="8" fill="#ffffff" stroke="#8bb9f0"/>
+  <rect x="866" y="616" width="94" height="34" rx="8" fill="#ffffff" stroke="#efb6b2"/>
+  <text x="257" y="638" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">Take Survey</text>
+  <text x="566" y="638" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#4b93df">Manage History</text>
+  <text x="894" y="638" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#ef7b76">Logout</text>
+</svg>

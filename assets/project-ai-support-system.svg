@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI Powered Customer Satisfaction and Support System preview</title>
+  <desc id="desc">A detailed preview inspired by the provided school customer satisfaction system screenshot, including browser chrome, school logos, seal, chatbot icon, and QR panel.</desc>
+  <defs>
+    <linearGradient id="page-bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f4f7fb"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="top-bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#25252a"/>
+      <stop offset="1" stop-color="#1e2025"/>
+    </linearGradient>
+    <linearGradient id="nav-blue" x1="0" x2="1">
+      <stop offset="0" stop-color="#1d356e"/>
+      <stop offset="1" stop-color="#1f3670"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" rx="30" fill="url(#page-bg)"/>
+
+  <rect x="0" y="0" width="1600" height="82" fill="url(#top-bar)"/>
+  <circle cx="42" cy="54" r="14" fill="none" stroke="#e6e8ec" stroke-width="2"/>
+  <path d="M48 44 36 54l12 10" fill="none" stroke="#e6e8ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="82" cy="54" r="12" fill="none" stroke="#e6e8ec" stroke-width="3"/>
+  <path d="M82 44v-6m0 32v-6m10-10h6m-32 0h6" stroke="#e6e8ec" stroke-width="2" stroke-linecap="round"/>
+  <rect x="350" y="27" width="860" height="46" rx="23" fill="#191b1f" stroke="#5d6169"/>
+  <rect x="414" y="37" width="1.5" height="26" fill="#5d6169"/>
+  <circle cx="390" cy="50" r="4" fill="#ffffff"/>
+  <path d="M396 56 404 64" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <text x="428" y="57" font-size="22" font-family="Arial, sans-serif" fill="#ffffff">sdosccpcsm.com/HomePage</text>
+  <rect x="1238" y="18" width="300" height="48" rx="16" fill="#2b2d33"/>
+  <circle cx="1315" cy="42" r="14" fill="#ffffff" opacity=".85"/>
+  <text x="1345" y="49" font-size="20" font-family="Arial, sans-serif" fill="#ffffff">Schools Division Office - C</text>
+
+  <rect x="0" y="82" width="1600" height="36" fill="url(#nav-blue)"/>
+  <circle cx="258" cy="100" r="6" fill="none" stroke="#d8e0f1" stroke-width="2"/>
+  <text x="276" y="106" font-size="18" font-family="Arial, sans-serif" fill="#dfe6f5">Philippine Standard Time</text>
+  <text x="534" y="106" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">Wednesday at March 18, 2026 at 08:29:34 PM</text>
+  <circle cx="1286" cy="100" r="5" fill="#dfe6f5"/>
+  <path d="M1286 86c7 0 12 5 12 12 0 9-12 18-12 18s-12-9-12-18c0-7 5-12 12-12Z" fill="#dfe6f5"/>
+  <text x="1310" y="106" font-size="18" font-family="Arial, sans-serif" fill="#dfe6f5">San Carlos City, Pangasinan, PH</text>
+
+  <rect x="0" y="118" width="1600" height="80" fill="#ffffff"/>
+  <circle cx="282" cy="158" r="28" fill="#fff" stroke="#d7deef" stroke-width="4"/>
+  <circle cx="282" cy="158" r="19" fill="#f8d244"/>
+  <path d="M282 133 288 149h17l-14 10 5 16-14-10-14 10 5-16-14-10h17z" fill="#1d5b8a" opacity=".75"/>
+  <text x="330" y="160" font-size="24" font-family="Arial, sans-serif" font-weight="800" fill="#151b26">SDO San Carlos City R1</text>
+  <text x="330" y="178" font-size="14" font-family="Arial, sans-serif" fill="#5e6b7b">Customer Satisfaction Measurement System</text>
+  <text x="760" y="167" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1a1a1a">Home</text>
+  <text x="864" y="167" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1a1a1a">About Us</text>
+  <text x="974" y="167" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1a1a1a">Features</text>
+  <text x="1078" y="167" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1a1a1a">Contact</text>
+  <circle cx="1311" cy="160" r="17" fill="#ffb02e"/>
+  <circle cx="1303" cy="153" r="12" fill="#ff6a3a"/>
+  <circle cx="1304" cy="160" r="2.4" fill="#2c3342"/>
+  <circle cx="1317" cy="160" r="2.4" fill="#2c3342"/>
+  <path d="M1307 168c3 2 7 2 10 0" fill="none" stroke="#2c3342" stroke-width="2" stroke-linecap="round"/>
+  <rect x="1230" y="114" width="152" height="32" rx="12" fill="#2f2f31"/>
+  <text x="1252" y="136" font-size="16" font-family="Arial, sans-serif" fill="#ffffff">Need help? I'm here!</text>
+
+  <rect x="0" y="198" width="1600" height="702" fill="url(#page-bg)"/>
+
+  <text x="254" y="430" font-size="62" font-family="Arial, sans-serif" font-weight="800" fill="#1f69f4">SCHOOLS DIVISION OFFICE</text>
+  <text x="254" y="505" font-size="62" font-family="Arial, sans-serif" font-weight="800" fill="#1f69f4">San Carlos City R1</text>
+  <text x="254" y="572" font-size="30" font-family="Arial, sans-serif" font-weight="700" fill="#1c2536">Customer Satisfaction Measurement System</text>
+  <text x="254" y="624" font-size="20" font-family="Arial, sans-serif" fill="#6b7687">Transform educational experiences through comprehensive feedback collection</text>
+  <text x="254" y="659" font-size="20" font-family="Arial, sans-serif" fill="#6b7687">and analysis. Our advanced measurement system empowers schools to understand</text>
+  <text x="254" y="694" font-size="20" font-family="Arial, sans-serif" fill="#6b7687">stakeholder satisfaction.</text>
+
+  <g transform="translate(270 735)">
+    <path d="M0 44c12-24 30-36 40-36 12 0 23 13 35 27-2 20-16 45-40 52-16 5-29-8-35-43Z" fill="#f2b51f"/>
+    <path d="M17 75c13-11 29-17 43-16-9 12-21 21-35 22-4 0-7-2-8-6Z" fill="#cf2327"/>
+    <path d="M61 21c10 8 20 22 23 37-11-4-22-12-29-22 0-6 2-11 6-15Z" fill="#244bd9"/>
+  </g>
+  <g transform="translate(372 742)">
+    <path d="M0 32c7-18 18-28 31-28 13 0 23 9 27 23-8 13-19 28-35 30C12 57 4 48 0 32Z" fill="#1848cf"/>
+    <path d="M18 6c6 3 12 8 17 15-6 3-13 4-20 3 0-6 1-12 3-18Z" fill="#e11c31"/>
+  </g>
+
+  <circle cx="1020" cy="535" r="165" fill="#fff" stroke="#d8deed" stroke-width="6"/>
+  <circle cx="1020" cy="535" r="122" fill="#fffdf6" stroke="#213971" stroke-width="10"/>
+  <circle cx="1020" cy="535" r="82" fill="#f6d34f"/>
+  <circle cx="1020" cy="535" r="54" fill="#ffffff"/>
+  <text x="920" y="416" transform="rotate(-76 920 416)" font-size="18" font-family="Arial, sans-serif" font-weight="800" fill="#111">SCHOOLS DIVISION OFFICE</text>
+  <text x="1132" y="666" transform="rotate(74 1132 666)" font-size="18" font-family="Arial, sans-serif" font-weight="800" fill="#111">SAN CARLOS CITY, PANGASINAN</text>
+  <path d="M1020 476 1036 504h34l-27 19 9 32-32-22-32 22 9-32-27-19h34z" fill="#f39a1a"/>
+  <path d="M979 591c13 34 32 58 41 58s28-24 41-58" fill="none" stroke="#1f9c4f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M989 620c12 9 21 15 31 15s19-6 31-15" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round"/>
+  <rect x="975" y="520" width="90" height="50" rx="8" fill="#ffffff" stroke="#cad6ea"/>
+  <text x="998" y="553" font-size="20" font-family="Arial, sans-serif" font-weight="800" fill="#2a57cd">DepED</text>
+
+  <rect x="1156" y="420" width="182" height="202" rx="12" fill="#ffffff" stroke="#d3ddef"/>
+  <text x="1214" y="455" font-size="18" font-family="Arial, sans-serif" fill="#2368f2">Scan QR Code</text>
+  <rect x="1184" y="474" width="126" height="126" fill="#111111"/>
+  <rect x="1196" y="486" width="24" height="24" fill="#ffffff"/>
+  <rect x="1240" y="486" width="18" height="18" fill="#ffffff"/>
+  <rect x="1274" y="486" width="24" height="24" fill="#ffffff"/>
+  <rect x="1196" y="530" width="14" height="14" fill="#ffffff"/>
+  <rect x="1224" y="526" width="24" height="24" fill="#ffffff"/>
+  <rect x="1268" y="530" width="30" height="30" fill="#ffffff"/>
+  <rect x="1196" y="572" width="24" height="24" fill="#ffffff"/>
+  <rect x="1240" y="576" width="16" height="16" fill="#ffffff"/>
+  <rect x="1274" y="572" width="24" height="24" fill="#ffffff"/>
+</svg>

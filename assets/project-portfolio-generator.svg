@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio and Resume Generator preview</title>
+  <desc id="desc">A detailed preview inspired by the provided portfolio generator screenshot, preserving the profile face, logo, browser frame, and main dashboard layout.</desc>
+  <defs>
+    <linearGradient id="browser-top" x1="0" x2="1">
+      <stop offset="0" stop-color="#eaf0fa"/>
+      <stop offset="1" stop-color="#d8e5fb"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" x2="1">
+      <stop offset="0" stop-color="#6b21d9"/>
+      <stop offset="1" stop-color="#2f77f1"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" x2="1">
+      <stop offset="0" stop-color="#7a24e8"/>
+      <stop offset="1" stop-color="#2d7cf3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" rx="30" fill="#eef2f8"/>
+  <rect x="0" y="0" width="1600" height="92" fill="url(#browser-top)"/>
+  <rect x="18" y="14" width="86" height="30" rx="12" fill="#ffffff" stroke="#cdd8ee"/>
+  <path d="M36 30h8m-4 4 4-4-4-4" fill="none" stroke="#44516b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="116" y="14" width="190" height="30" rx="12" fill="#ffffff" stroke="#cdd8ee"/>
+  <text x="140" y="33" font-size="16" font-family="Arial, sans-serif" fill="#3e4a63">Home - Portfolio Ge...</text>
+  <rect x="320" y="14" width="204" height="30" rx="12" fill="#ffffff" stroke="#cdd8ee"/>
+  <text x="344" y="33" font-size="16" font-family="Arial, sans-serif" fill="#3e4a63">Portfolio - Aiah Arcet...</text>
+  <rect x="538" y="14" width="194" height="30" rx="12" fill="#ffffff" stroke="#cdd8ee"/>
+  <text x="562" y="33" font-size="16" font-family="Arial, sans-serif" fill="#3e4a63">Resume_Joerenz...</text>
+  <rect x="746" y="14" width="950" height="30" rx="12" fill="#ffffff" stroke="#cdd8ee"/>
+  <circle cx="30" cy="64" r="10" fill="none" stroke="#4b566d" stroke-width="2.5"/>
+  <path d="M36 56 24 64l12 8" fill="none" stroke="#4b566d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="68" cy="64" r="9" fill="none" stroke="#4b566d" stroke-width="2.5"/>
+  <path d="M68 55v-5m0 28v-5m9-9h5m-28 0h5" stroke="#4b566d" stroke-width="2" stroke-linecap="round"/>
+  <rect x="112" y="48" width="1360" height="34" rx="17" fill="#ffffff" stroke="#c8d4ea"/>
+  <circle cx="136" cy="65" r="10" fill="none" stroke="#4b566d" stroke-width="2"/>
+  <path d="M142 71 149 78" fill="none" stroke="#4b566d" stroke-width="2"/>
+  <text x="160" y="71" font-size="16" font-family="Arial, sans-serif" fill="#3f4c64">localhost/portfolio/home.php</text>
+
+  <rect x="76" y="118" width="1448" height="68" fill="url(#header)"/>
+  <circle cx="122" cy="152" r="22" fill="#ffffff"/>
+  <circle cx="122" cy="152" r="14" fill="#1f1f1f"/>
+  <text x="110" y="151" font-size="10" font-family="Arial, sans-serif" font-weight="800" fill="#ffffff">PORT</text>
+  <text x="106" y="163" font-size="10" font-family="Arial, sans-serif" font-weight="800" fill="#ffffff">FOLIO</text>
+  <text x="158" y="158" font-size="20" font-family="Arial, sans-serif" fill="#ffffff">Portfolio Generator</text>
+  <text x="1008" y="158" font-size="16" font-family="Arial, sans-serif" fill="#ffffff">Portfolio Templates</text>
+  <text x="1196" y="158" font-size="16" font-family="Arial, sans-serif" fill="#ffffff">Resume Templates</text>
+  <text x="1370" y="158" font-size="16" font-family="Arial, sans-serif" fill="#ffffff">Logout</text>
+
+  <rect x="560" y="126" width="330" height="108" rx="10" fill="#ffffff" stroke="#d5ddef"/>
+  <circle cx="604" cy="176" r="24" fill="#eef9e7" stroke="#d7edc8"/>
+  <path d="M592 176l9 9 15-18" fill="none" stroke="#8dcf77" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="656" y="165" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#474140">Hello ! Mikha Lim</text>
+  <text x="656" y="196" font-size="16" font-family="Arial, sans-serif" fill="#6f6d6a">Welcome to Portfolio Generator</text>
+
+  <rect x="136" y="222" width="1264" height="386" rx="18" fill="#ffffff" stroke="#dde5f3"/>
+  <circle cx="770" cy="358" r="108" fill="url(#ring)"/>
+  <circle cx="770" cy="358" r="78" fill="#ffffff"/>
+  <circle cx="770" cy="358" r="64" fill="#f2c6d5"/>
+  <path d="M724 350c8-38 42-62 74-52 17 5 32 20 38 38-10-7-23-12-39-12-25 0-40 12-54 26-8 8-18 12-28 13 2-4 5-9 9-13Z" fill="#a10f2b"/>
+  <path d="M724 350c5 25 20 51 46 64 19 10 40 8 58-3-7 17-21 31-39 38-29 12-66-2-83-32-12-21-10-48 4-67 3-4 8-8 14-11Z" fill="#b1203f"/>
+  <ellipse cx="770" cy="372" rx="36" ry="44" fill="#f4d1bf"/>
+  <circle cx="758" cy="364" r="3.2" fill="#3d2f2a"/>
+  <circle cx="785" cy="364" r="3.2" fill="#3d2f2a"/>
+  <path d="M760 389c7 4 16 4 23 0" fill="none" stroke="#c87c6c" stroke-width="3" stroke-linecap="round"/>
+  <rect x="742" y="405" width="56" height="20" rx="10" fill="#61796a"/>
+  <rect x="758" y="290" width="24" height="16" rx="6" fill="#2a2a2a"/>
+  <rect x="748" y="286" width="16" height="8" rx="4" fill="#ab2020"/>
+  <rect x="776" y="286" width="16" height="8" rx="4" fill="#ab2020"/>
+
+  <text x="608" y="504" font-size="42" font-family="Arial, sans-serif" font-weight="800" fill="#222d3d">Welcome, Mikha!</text>
+  <text x="270" y="556" font-size="18" font-family="Arial, sans-serif" fill="#70798a">Explore the powerful features of the Portfolio Generator to create stunning portfolios and resumes</text>
+  <text x="430" y="584" font-size="18" font-family="Arial, sans-serif" fill="#70798a">that leave a lasting impression.</text>
+
+  <text x="488" y="684" font-size="34" font-family="Arial, sans-serif" fill="#252d40">Why Choose Portfolio Generator?</text>
+  <rect x="138" y="726" width="382" height="94" rx="14" fill="#ffd859"/>
+  <rect x="548" y="726" width="382" height="94" rx="14" fill="#ffffff" stroke="#dce4f4"/>
+  <rect x="958" y="726" width="382" height="94" rx="14" fill="#f06ac4"/>
+</svg>
